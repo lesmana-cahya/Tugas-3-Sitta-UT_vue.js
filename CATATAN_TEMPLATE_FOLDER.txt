@@ -1,0 +1,25 @@
+
+
+PERBAIKAN STRUKTUR TEMPLATE
+
+Template yang digunakan:
+- templates/stock-table.html      -> template id="tpl-stock"
+- templates/do-tracking.html      -> template id="tpl-tracking"
+- templates/order-form.html       -> template id="tpl-order"
+- templates/status-badge.html     -> template id="tpl-badge"
+- templates/app-modal.html        -> template id="tpl-modal"
+
+Komponen tetap berada di folder /js/components dengan penamaan kebab-case:
+- stock-table.js
+- do-tracking.js
+- order-form.js
+- status-badge.js
+- app-modal.js
+
+Index.html memakai tab state:
+- tab === 'stok'
+- tab === 'tracking'
+- tab === 'order'
+
+Catatan menjalankan aplikasi:
+Gunakan Live Server VS Code atau localhost, jangan langsung klik index.html, karena template eksternal dimuat menggunakan fetch().
